@@ -1,13 +1,25 @@
 {
-  "lastUpdated": "2026-12-04T20:38:22.849Z",
+  "lastUpdated": "2026-12-05T07:16:25.318Z",
   "feedTitle": "SLOT-CAST | Der all_in_gam3s Podcast",
   "feedDescription": "Der SLOT-CAST ist ein Podcast über Slots, Glücksspiel, Gaming und die Mechaniken dahinter.\nWir sprechen locker und direkt über Anbieter, Spiele, Branche, Suchtmechaniken und die Verbindung zwischen Gambling und Gaming – ohne pauschal zu urteilen, aber mit klarem Blick auf das, was viele oft nicht sehen.",
   "feedImageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45917265/45917265-1778146070627-1f954a1c25b86.jpg",
   "feedLink": "https://podcasters.spotify.com/pod/show/all-in-gam3s",
   "feedAuthor": "all_in_gam3s",
   "feedLanguage": "de-de",
-  "episodeCount": 32,
+  "episodeCount": 33,
   "episodes": [
+    {
+      "guid": "33d72e8f-8309-4859-aeec-1b090eaf4fa8",
+      "episodeNum": "32",
+      "title": "SLOT-CAST #032 - Bullshark Games, Hacksaw OpenRGS, Nonnen, Haie & über 1 Mio. € Gewinn",
+      "description": "&lt;p&gt;Bullshark Games startet Ende 2023 mit Mafia Clash und entwickelt sich innerhalb weniger Jahre zu einem der auffälligsten jungen OpenRGS-Studios.&lt;/p&gt;&lt;p&gt;In SLOT-CAST #032 sprechen Mo und Guru über Gründer Andre Villandberg, die estnische Gamble OÜ, die Zusammenarbeit mit Hacksaw Gaming, echte Unternehmenszahlen und die Frage, wie ein Studio mit einem sehr kleinen eigenen Team bereits 44 Slots veröffentlichen und auf mehr als 1.000 Webseiten vertreten sein kann.&lt;/p&gt;&lt;p&gt;Außerdem geht es um Mafia Clash, Holy Heist, Age of Seth, Junkyard Kings 2 und Bullshark Brawl sowie um Walking Wilds, Cell Multipliers, Progression, Bonus Gambles und FeatureSpins.&lt;/p&gt;&lt;p&gt;Und natürlich klären wir die wichtigste Frage der Folge: Warum existieren ein Slot mit bankraubenden Nonnen und einer mit Wrestling-Haien?&lt;/p&gt;&lt;p&gt;Glücksspiel ist Unterhaltung mit Risiko und kein Einkommen, keine Rettung und kein Plan B.&lt;/p&gt;",
+      "pubDate": "2026-12-04T14:00:00.000Z",
+      "url": "https://anchor.fm/s/11248c624/podcast/play/130395417/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F438036568-44100-2-21eda6897aed28.mp3",
+      "duration": "01:08:15",
+      "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45917265/45917265-1778146070627-1f954a1c25b86.jpg",
+      "season": "1",
+      "explicit": true
+    },
     {
       "guid": "81e51192-b0d7-41ec-8e5e-4b239dc937c1",
       "episodeNum": null,
