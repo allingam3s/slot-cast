@@ -1,13 +1,25 @@
 {
-  "lastUpdated": "2026-12-11T14:43:15.895Z",
+  "lastUpdated": "2026-12-12T09:19:18.780Z",
   "feedTitle": "SLOT-CAST | Der all_in_gam3s Podcast",
   "feedDescription": "Der SLOT-CAST ist ein Podcast über Slots, Glücksspiel, Gaming und die Mechaniken dahinter.\nWir sprechen locker und direkt über Anbieter, Spiele, Branche, Suchtmechaniken und die Verbindung zwischen Gambling und Gaming – ohne pauschal zu urteilen, aber mit klarem Blick auf das, was viele oft nicht sehen.",
   "feedImageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45917265/45917265-1778146070627-1f954a1c25b86.jpg",
   "feedLink": "https://podcasters.spotify.com/pod/show/all-in-gam3s",
   "feedAuthor": "all_in_gam3s",
   "feedLanguage": "de-de",
-  "episodeCount": 33,
+  "episodeCount": 34,
   "episodes": [
+    {
+      "guid": "7d445120-7538-44b5-9480-41499b3f04e1",
+      "episodeNum": "33",
+      "title": "SLOT-CAST #033 - Clawbuster, digitale Greifautomaten, der teure Panda & warum wir diesen Podcast machen",
+      "description": "&lt;p&gt;Warum gibt es den SLOT-CAST eigentlich? Und warum kostet ein digitaler Panda plötzlich das Tausendfache des Grundeinsatzes?&lt;/p&gt;&lt;p&gt;In Folge 33 sprechen Guru und Mo zunächst darüber, warum sie diesen Podcast machen, weshalb sie die Glücksspielbranche recherchieren und wie sich Aufklärung, kritische Betrachtung, Unterhaltung und Humor miteinander verbinden lassen.&lt;/p&gt;&lt;p&gt;Anschließend nimmt unser Slotologe Guru den Anbieter Clawbuster auseinander. Ein junges Studio aus Zypern, dessen Geschichte mit echten Greifautomaten begann und dessen Portfolio inzwischen klassische Spielautomaten, Plinko und verschiedene Greifmechaniken umfasst.&lt;/p&gt;&lt;p&gt;Wir sprechen über die Unternehmensgeschichte, Mitarbeiter, Finanzen, Lizenzen, die Zusammenarbeit mit BGaming und die Mathematik hinter Candy Claw, Book of Claws, Aztec’s Claw Wild Dice, Panda Claw Jackpot und weiteren Spielen.&lt;/p&gt;&lt;p&gt;Außerdem erklären wir, warum ein 500x-Treffer trotzdem einen finanziellen Verlust bedeuten kann und weshalb eine hundertprozentige Trefferquote keine hundertprozentige Gewinnquote ist.&lt;/p&gt;&lt;p&gt;Gegenseitige Sticheleien, fragwürdige Geschäftsideen und ein finanziell anspruchsvoller Panda inklusive.&lt;/p&gt;&lt;p&gt;🎙️ &lt;a href=&quot;https://derslotcast.com&quot;&gt;https://derslotcast.com&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🔞 Glücksspiel kann abhängig machen und ist mit finanziellen Risiken verbunden. Der SLOT-CAST dient der Information, Unterhaltung und Aufklärung, nicht der Aufforderung zur Teilnahme am Glücksspiel.&lt;/p&gt;&lt;p&gt;Hilfe und Informationen:&lt;br&gt;&lt;a href=&quot;https://www.check-dein-spiel.de/&quot;&gt;https://www.check-dein-spiel.de/&lt;/a&gt;&lt;br&gt;&lt;a href=&quot;https://www.begambleaware.org/&quot;&gt;https://www.begambleaware.org/&lt;/a&gt;&lt;/p&gt;",
+      "pubDate": "2026-12-11T14:00:00.000Z",
+      "url": "https://anchor.fm/s/11248c624/podcast/play/131016086/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438966449-44100-2-cdd21fd5145378.mp3",
+      "duration": "01:56:15",
+      "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45917265/45917265-1778146070627-1f954a1c25b86.jpg",
+      "season": "1",
+      "explicit": true
+    },
     {
       "guid": "33d72e8f-8309-4859-aeec-1b090eaf4fa8",
       "episodeNum": "32",
