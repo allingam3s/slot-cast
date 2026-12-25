@@ -1,12 +1,20 @@
 name: RSS-Feed aktualisieren
 
 on:
-  # Automatisch alle 6 Stunden
+  # Automatische Folgenaktualisierung
   schedule:
-    - cron: '0 */6 * * *'
-  # Manuell auslösbar im GitHub-Interface (Actions-Tab → "Run workflow")
-  workflow_dispatch:
+    - cron: '5 15 * * *'
+      timezone: 'Europe/Berlin'
+    - cron: '20 15 * * 5'
+      timezone: 'Europe/Berlin'
+    - cron: '5 16 * * 5'
+      timezone: 'Europe/Berlin'
+    - cron: '17 */6 * * *'
+      timezone: 'Europe/Berlin'
 
+  # Manuelle Aktualisierung
+  workflow_dispatch:
+  
 permissions:
   contents: write
   actions: write
