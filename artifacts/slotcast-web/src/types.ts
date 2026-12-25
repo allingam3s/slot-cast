@@ -62,4 +62,17 @@ export interface LegalPage {
 export interface LegalData {
   impressum: LegalPage;
   datenschutz: LegalPage;
+  profile: LegalProfile;
+  releaseMode: 'podcast-preview';
+  reviewStatus: 'draft' | 'approved';
+}
+
+export type LegalPageKey = "impressum" | "datenschutz";
+
+export interface LegalProfile {
+  provider: string;
+  address: string;
+  email: string;
+  telephone: string;
+  responsible: string;
 }

@@ -1,26 +1,31 @@
 {
+  "releaseMode": "podcast-preview",
+  "reviewStatus": "approved",
+  "profile": {
+    "provider": "Moritz Brozio",
+    "address": "Remchinger Straße 64\n76307 Karlsbad\nDeutschland",
+    "email": "kontakt.allingames@gmail.com",
+    "telephone": "+49 7202 2714907",
+    "responsible": "Moritz Brozio\nRemchinger Straße 64\n76307 Karlsbad\nDeutschland"
+  },
   "impressum": {
     "title": "Impressum",
     "content": [
       {
-        "heading": "Angaben gemäß § 5 TMG",
-        "text": "**[Dein vollständiger Name]**\n[Straße und Hausnummer]\n[PLZ Ort]\n\nE-Mail: [deine@email.de]"
+        "heading": "Anbieter und Kontakt",
+        "text": "**{{provider}}**\n{{address}}\nE-Mail: {{email}}\nTelefon: {{telephone}}"
       },
       {
-        "heading": "Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV",
-        "text": "[Dein vollständiger Name]\n[Straße und Hausnummer]\n[PLZ Ort]"
+        "heading": "Redaktionelle Verantwortung",
+        "text": "Verantwortlich für die redaktionellen Inhalte nach § 18 Abs. 2 MStV, soweit anwendbar:\n{{responsible}}"
       },
       {
-        "heading": "Haftungsausschluss",
-        "text": "Die Inhalte dieser Webseite wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich."
+        "heading": "Kontakt",
+        "text": "Fragen zum Podcast und zur Merch-Vorschau: {{email}} oder telefonisch unter {{telephone}}.\nTelefonische Servicezeiten: Montag bis Freitag, 8–18 Uhr. Bei Nichterreichbarkeit kannst du eine Nachricht auf dem Anrufbeantworter hinterlassen."
       },
       {
-        "heading": "Haftung für Links",
-        "text": "Unser Angebot enthält Links zu externen Webseiten Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich."
-      },
-      {
-        "heading": "Urheberrecht",
-        "text": "Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers."
+        "heading": "Merch-Vorschau",
+        "text": "Derzeit sind noch keine Bestellungen möglich. Diese Website stellt ausschließlich eine Vorschau bereit; es werden keine Bestellungen oder Zahlungen entgegengenommen."
       }
     ]
   },
@@ -28,28 +33,36 @@
     "title": "Datenschutzerklärung",
     "content": [
       {
-        "heading": "1. Datenschutz auf einen Blick",
-        "text": "Die Nutzung dieser Webseite ist in der Regel ohne Angabe personenbezogener Daten möglich. Diese Seite erhebt und speichert keine personenbezogenen Daten aktiv."
+        "heading": "1. Verantwortlicher und Geltungsbereich",
+        "text": "{{provider}}\n{{address}}\nE-Mail: {{email}}\nTelefon: {{telephone}}\nDiese Datenschutzerklärung gilt für den Podcast-Auftritt derslotcast.com einschließlich der nicht bestellbaren Merch-Vorschau sowie die Kontaktaufnahme mit uns. Eine Verkaufsabwicklung über diese Website findet nicht statt."
       },
       {
-        "heading": "2. Hosting bei GitHub Pages",
-        "text": "Diese Website wird bei GitHub Pages gehostet. Anbieter ist die GitHub Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA. Beim Abruf der Seiten kann GitHub Serverlogs mit IP-Adressen und Zugriffszeiten speichern. Weitere Informationen findest du in der Datenschutzerklärung von GitHub: https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement"
+        "heading": "2. Hosting und Zugriffsdaten",
+        "text": "Die Website wird über GitHub Pages (GitHub, Inc.) als statische Website ausgeliefert. Für die Übermittlung der Inhalte werden technische Verbindungsdaten (insbesondere IP-Adresse, Zeitpunkt und angeforderte Ressource) verarbeitet. GitHub protokolliert und speichert laut eigenen Angaben die IP-Adresse der Besuchenden zum Schutz des Dienstes. Rechtsgrundlage für die Bereitstellung und den sicheren Betrieb ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse liegt in einem verlässlichen und sicheren Internetauftritt. GitHub ist Empfänger der für die Auslieferung erforderlichen Daten. Informationen zur Verarbeitung durch GitHub und zur jeweiligen Aufbewahrung:\nhttps://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement\nhttps://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages"
       },
       {
-        "heading": "3. Externe Podcast-Plattformen",
-        "text": "Die Podcast-Inhalte werden über externe Plattformen (Spotify, YouTube, Amazon Music u. a.) bereitgestellt. Beim Aufrufen der verlinkten Dienste gelten die jeweiligen Datenschutzbestimmungen der Anbieter. Diese Seite überträgt beim Klick auf einen Plattform-Link keine Daten an die Plattform — erst beim Öffnen der Plattform-Seite selbst gelten deren Bedingungen."
+        "heading": "3. Episodenübersicht und externe Hörprobe",
+        "text": "Die Episodenliste wird vorab durch einen automatisierten Abruf des Podcast-RSS-Feeds erstellt und als Datei auf der Website bereitgestellt. Deine Browser-Verbindung zum Hostingdienst ist für den Abruf der Liste ausreichend.\nDie Hörprobe wird erst geladen, wenn du aktiv auf „Hörprobe laden und abspielen“ klickst. Dein Browser stellt dann eine Verbindung zu den Podcast-Audioservern von Spotify/Anchor her. Dabei werden technische Verbindungsdaten wie die IP-Adresse und Browserinformationen übertragen; der Audiodienst kann Wiedergabeinformationen verarbeiten. Mit dem Laden der Hörprobe willigst du in die hierfür erforderliche Verbindung und Datenübermittlung ein (Art. 6 Abs. 1 lit. a DSGVO). Das Anhören ist freiwillig. Du kannst die Einwilligung jederzeit für die Zukunft widerrufen, indem du „Externe Hörprobe beenden“ auswählst; bereits erfolgte Übermittlungen bleiben davon unberührt. Die vollständigen Folgen sind alternativ über die verlinkten Plattformen aufrufbar.\nInformationen des Dienstes (einschließlich internationaler Übermittlungen und Aufbewahrung): https://www.spotify.com/de/legal/privacy-policy/"
       },
       {
-        "heading": "4. RSS-Feed",
-        "text": "Der Podcast-RSS-Feed wird über Anchor (Spotify for Podcasters) bereitgestellt. Die Episodendaten werden regelmäßig auf diese Seite übertragen und als statische Datei gespeichert. Es werden keine Nutzerdaten an Anchor übertragen, wenn du diese Seite besuchst."
+        "heading": "4. Schriftarten, Cookies und externe Links",
+        "text": "Die Schriftdateien und grafischen Elemente der Website werden lokal vom eigenen Webhosting bereitgestellt. Die Website selbst setzt keine Analyse- oder Werbe-Cookies und enthält keine entsprechenden Tracking-Skripte. Externe Dienste können bei ihrem Aufruf eigenständig personenbezogene Daten verarbeiten und Wiedererkennungstechniken einsetzen.\nDie Verweise zu Spotify, Podimo, YouTube, YouTube Music, Amazon Music, Castbox, Pocket Casts, Twitch und Beacons sind normale Links. Erst beim Öffnen eines Links stellt dein Browser eine Verbindung zum jeweiligen Ziel her. Dort gelten auch dessen Datenschutzinformationen. Die Hörprobe ist gesondert in Abschnitt 3 beschrieben."
       },
       {
-        "heading": "5. Kontakt",
-        "text": "Wenn du uns per E-Mail kontaktierst, werden deine Angaben aus der E-Mail zur Bearbeitung der Anfrage gespeichert. Diese Daten geben wir nicht ohne deine Einwilligung weiter und löschen sie, sobald die Anfrage erledigt ist."
+        "heading": "5. Kontakt per E-Mail und Telefon",
+        "text": "Wenn du uns per E-Mail kontaktierst, verarbeiten wir deine E-Mail-Adresse, den Inhalt deiner Anfrage und von dir mitgeteilte Angaben zur Beantwortung. Das Postfach wird über Gmail (Google) betrieben. Bei Telefonanrufen können die übermittelte Telefonnummer, der Zeitpunkt und die Dauer des Anrufs, Gesprächsinhalte und von dir genannte Informationen verarbeitet werden. Hinterlässt du eine Nachricht auf dem Anrufbeantworter, wird diese auf unserer FRITZ!Box aufgenommen und als Audiodatei an das Kontaktpostfach versandt. Dies dient der Bearbeitung deiner Anfrage und einem etwaigen Rückruf. Neben mir kann ein mit der Kontaktbearbeitung betrautes Teammitglied das Kontaktpostfach nutzen. Telekommunikations- und E-Mail-Dienstleister erhalten die zur Übermittlung erforderlichen Daten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (unser Interesse an der Kommunikation und Beantwortung von Anfragen), bei der Anbahnung oder Abwicklung eines Vertrags Art. 6 Abs. 1 lit. b DSGVO, soweit einschlägig, sowie Art. 6 Abs. 1 lit. c DSGVO, soweit gesetzliche Pflichten bestehen. Die Bereitstellung deiner Kontaktdaten ist freiwillig; ohne ausreichende Angaben können wir deine Anfrage möglicherweise nicht bearbeiten.\nGoogle-Datenschutzinformationen: https://policies.google.com/privacy?hl=de"
       },
       {
-        "heading": "6. Keine Cookies",
-        "text": "Diese Webseite verwendet keine Cookies und keine Tracking-Technologien."
+        "heading": "6. Empfänger und Datenübermittlungen außerhalb des EWR",
+        "text": "Empfänger sind je nach Nutzung insbesondere GitHub als Webhost, Spotify/Anchor bei freiwilliger Audiowiedergabe, Google als Betreiber des Kontaktpostfachs, Telekommunikationsanbieter und berechtigte Personen für die Kontaktbearbeitung. Die genannten Dienste können Daten auch außerhalb des Europäischen Wirtschaftsraums (EWR) verarbeiten. GitHub und Google informieren über ihre Nutzung des EU-US Data Privacy Framework sowie Standardvertragsklauseln für entsprechende Übermittlungen. Spotify beschreibt in seiner Datenschutzerklärung Übermittlungen auf Grundlage von Angemessenheitsbeschlüssen und Standardvertragsklauseln. Informationen zu den jeweiligen Garantien und Auskunftsmöglichkeiten findest du unter:\nhttps://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement\nhttps://policies.google.com/privacy/frameworks?hl=de\nhttps://www.spotify.com/de/legal/privacy-policy/\nBei gesetzlicher Verpflichtung können Daten auch an zuständige Behörden übermittelt werden."
+      },
+      {
+        "heading": "7. Speicherdauer",
+        "text": "Kontaktanfragen und hinterlassene Sprachnachrichten werden nach abschließender Bearbeitung gelöscht, sofern keine weitere Aufbewahrung für die Anfrage, berechtigte Rechtsansprüche oder gesetzliche Pflichten erforderlich ist. Sprachnachrichten können sowohl auf der FRITZ!Box als auch im E-Mail-Postfach liegen; die Löschung betrifft beide Ablageorte. Für Daten bei externen Diensten gelten deren in den verlinkten Datenschutzinformationen erläuterte Aufbewahrungsregeln."
+      },
+      {
+        "heading": "8. Deine Rechte",
+        "text": "Nach Maßgabe der DSGVO hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit. Beruht die Verarbeitung auf Art. 6 Abs. 1 lit. f DSGVO, kannst du aus Gründen, die sich aus deiner besonderen Situation ergeben, nach Art. 21 DSGVO widersprechen. Eine Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen. Du hast das Recht, dich bei einer Datenschutzaufsichtsbehörde zu beschweren, zum Beispiel beim Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg: https://www.baden-wuerttemberg.datenschutz.de/beschwerde/\nAnfragen zu deinen Rechten: {{email}}. Eine automatisierte Entscheidung mit rechtlicher oder vergleichbar erheblicher Wirkung ist für diese Website nicht vorgesehen."
       }
     ]
   }

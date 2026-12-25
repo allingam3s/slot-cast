@@ -1,0 +1,5 @@
+Inter und Exo 2, lokale Latin-WOFF2-Dateien
+Quelle: @fontsource/inter 6.0.0 und @fontsource/exo-2 6.0.0, jeweils Latin (normal).
+Die beiliegenden Lizenzdateien der jeweiligen Schrift sind unverändert enthalten.
+https://fontsource.org/fonts/inter
+https://fontsource.org/fonts/exo-2

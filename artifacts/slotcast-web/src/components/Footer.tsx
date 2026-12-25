@@ -9,9 +9,12 @@ export function Footer() {
         <p className="font-medium">
           © {currentYear} all_in_gam3s – SLOT-CAST
         </p>
-        <div className="flex items-center justify-center gap-6 text-sm">
+        <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm">
+          <Link href="/merch-info" className="hover:underline opacity-80 hover:opacity-100 transition-opacity">
+            Merch-Vorschau
+          </Link>
           <Link href="/impressum" className="hover:underline opacity-80 hover:opacity-100 transition-opacity">
-            Impressum
+            Impressum & Kontakt
           </Link>
           <Link href="/datenschutz" className="hover:underline opacity-80 hover:opacity-100 transition-opacity">
             Datenschutz

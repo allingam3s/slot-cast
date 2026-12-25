@@ -1,4 +1,6 @@
 import { useEffect } from "react";
+import { Link } from "wouter";
+import { Panel } from "../components/Panel";
 import { Header } from "../components/Header";
 import { LatestEpisode } from "../components/LatestEpisode";
 import { AllEpisodes } from "../components/AllEpisodes";
@@ -69,6 +71,17 @@ export default function Home() {
           <AllEpisodes />
           <Platforms />
           <AdditionalLinks />
+          <section aria-labelledby="merch-preview-title" className="mb-10 md:mb-14">
+            <h2 id="merch-preview-title" className="heading-exo section-heading">SLOT-CAST Merch</h2>
+            <Panel className="flex flex-col sm:flex-row gap-5 items-center">
+              <img src={`${import.meta.env.BASE_URL}images/merch/classic-schwarz.webp`} alt="Vorschau des schwarzen SLOT-CAST Classic-Shirts" className="w-full sm:w-44 rounded-xl object-contain" width="1536" height="1024" loading="lazy" />
+              <div className="flex-1">
+                <h3 className="heading-exo text-xl font-bold">Unser Community-Merch kommt bald</h3>
+                <p className="mt-1 mb-3">Derzeit sind noch keine Bestellungen möglich.</p>
+                <Link href="/merch-info" className="inline-flex bg-black text-[#B7F3E8] px-4 py-2.5 rounded-lg font-bold hover:bg-black/80">Designs ansehen →</Link>
+              </div>
+            </Panel>
+          </section>
         </main>
         <Footer />
       </div>

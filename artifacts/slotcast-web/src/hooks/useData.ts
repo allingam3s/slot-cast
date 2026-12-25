@@ -42,7 +42,7 @@ export function useEpisodes() {
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
-    fetch(dataUrl("episodes.json"))
+    fetch(dataUrl("episodes.json"), { cache: "no-cache" })
       .then((r) => r.json())
       .then(setData)
       .catch((err) => console.error("Failed to load episodes:", err))

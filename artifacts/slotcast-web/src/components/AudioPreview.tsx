@@ -14,6 +14,7 @@ interface Props {
 
 export function AudioPreview({ url }: Props) {
   const ref   = useRef<HTMLAudioElement>(null);
+  const [loaded, setLoaded] = useState(false);
   const [playing, setPlaying]   = useState(false);
   const [time,    setTime]      = useState(0);
   const [ended,   setEnded]     = useState(false);
@@ -33,7 +34,7 @@ export function AudioPreview({ url }: Props) {
       }
     };
     const onEnded = () => { setPlaying(false); setEnded(true); };
-    const onErr   = () => { setError(true); setPlaying(false); };
+    const onErr   = () => { if (a.getAttribute('src')) { setError(true); setPlaying(false); } };
 
     a.addEventListener('timeupdate', onTime);
     a.addEventListener('ended',      onEnded);
@@ -57,14 +58,30 @@ export function AudioPreview({ url }: Props) {
         setTime(0);
         setEnded(false);
       }
-      a.play().catch(() => setError(true));
+      // No external audio request until the visitor chooses playback.
+      if (!a.getAttribute("src")) { a.src = url; setLoaded(true); }
+      a.play().catch(() => { if (a.getAttribute('src')) { setError(true); setPlaying(false); } });
       setPlaying(true);
     }
   };
 
+  const unload = () => {
+    const a = ref.current;
+    if (a) {
+      a.pause();
+      a.removeAttribute("src");
+      a.load();
+    }
+    setLoaded(false);
+    setPlaying(false);
+    setEnded(false);
+    setError(false);
+    setTime(0);
+  };
+
   const seek = (e: React.MouseEvent<HTMLDivElement>) => {
     const a = ref.current;
-    if (!a || error) return;
+    if (!a || error || !a.getAttribute("src")) return;
     const rect = e.currentTarget.getBoundingClientRect();
     const pct  = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
     const t    = pct * MAX_S;
@@ -75,22 +92,21 @@ export function AudioPreview({ url }: Props) {
 
   const pct = (time / MAX_S) * 100;
 
-  if (error) {
-    return (
-      <p className="text-sm font-semibold text-black/50 mb-6">
-        Audio konnte nicht geladen werden – vollständige Folge auf den Plattformen verfügbar.
-      </p>
-    );
-  }
-
   return (
     <div className="mb-6">
-      <audio ref={ref} src={url} preload="none" />
+      <audio ref={ref} preload="none" />
 
-      <div className="flex items-center gap-4">
+      {!loaded && (
+        <div className="mb-3">
+          <p className="text-xs text-black/75 mb-2">Mit dem Laden der Hörprobe stimmst du der Verbindung zu Spotify/Anchor und der dafür erforderlichen Datenübermittlung (z. B. IP-Adresse) zu. Die Wiedergabe ist freiwillig. Informationen stehen in der Datenschutzerklärung.</p>
+          <button type="button" onClick={toggle} className="rounded-lg bg-black text-[#B7F3E8] px-3 py-2 text-sm font-bold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2">Hörprobe laden und abspielen</button>
+        </div>
+      )}
+      {loaded && <div className="flex items-center gap-4">
         {/* Play / Pause */}
         <button
           onClick={toggle}
+          disabled={error}
           aria-label={playing ? 'Pause' : 'Abspielen'}
           className="flex-shrink-0 w-12 h-12 rounded-full bg-black text-[#B7F3E8] flex items-center justify-center hover:bg-black/80 active:scale-95 transition-all"
         >
@@ -126,7 +142,13 @@ export function AudioPreview({ url }: Props) {
             </span>
           </div>
         </div>
-      </div>
+      </div>}
+      {loaded && (
+        <div className="mt-2">
+          {error && <p className="text-sm font-semibold">Audio konnte nicht geladen werden – die vollständige Folge findest du auf den Plattformen.</p>}
+          <button type="button" onClick={unload} className="underline text-xs font-semibold">Externe Hörprobe beenden</button>
+        </div>
+      )}
 
       {ended && (
         <p className="mt-2 text-xs font-semibold text-black/60">

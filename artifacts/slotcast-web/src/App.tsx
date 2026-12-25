@@ -5,6 +5,7 @@ import NotFound from '@/pages/not-found';
 const Home = lazy(() => import('@/pages/Home'));
 const Impressum = lazy(() => import('@/pages/Impressum'));
 const Datenschutz = lazy(() => import('@/pages/Datenschutz'));
+const MerchInfo = lazy(() => import('@/pages/MerchInfo'));
 
 function Fallback() {
   return (
@@ -22,7 +23,17 @@ function Router() {
       <Switch>
         <Route path="/" component={Home} />
         <Route path="/impressum" component={Impressum} />
+        <Route path="/kontakt" component={Impressum} />
+        <Route path="/kontakt/" component={Impressum} />
         <Route path="/datenschutz" component={Datenschutz} />
+        <Route path="/merch-info" component={MerchInfo} />
+
+
+        <Route path="/impressum/" component={Impressum} />
+        <Route path="/datenschutz/" component={Datenschutz} />
+        <Route path="/merch-info/" component={MerchInfo} />
+
+
         <Route component={NotFound} />
       </Switch>
     </Suspense>
