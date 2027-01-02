@@ -1,13 +1,25 @@
 {
-  "lastUpdated": "2027-01-01T22:47:23.368Z",
+  "lastUpdated": "2027-01-02T03:32:01.372Z",
   "feedTitle": "SLOT-CAST | Der all_in_gam3s Podcast",
   "feedDescription": "Der SLOT-CAST ist ein Podcast über Slots, Glücksspiel, Gaming und die Mechaniken dahinter.\nWir sprechen locker und direkt über Anbieter, Spiele, Branche, Suchtmechaniken und die Verbindung zwischen Gambling und Gaming – ohne pauschal zu urteilen, aber mit klarem Blick auf das, was viele oft nicht sehen.",
   "feedImageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45917265/45917265-1778146070627-1f954a1c25b86.jpg",
   "feedLink": "https://podcasters.spotify.com/pod/show/all-in-gam3s",
   "feedAuthor": "all_in_gam3s",
   "feedLanguage": "de-de",
-  "episodeCount": 35,
+  "episodeCount": 36,
   "episodes": [
+    {
+      "guid": "0a8472fd-8387-4fa4-a162-fe759e364961",
+      "episodeNum": "35",
+      "title": "SLOT-CAST #035 - Evoplay: Endgegner, Shooter und die Illusion der Kontrolle",
+      "description": "&lt;p&gt;Kann Guru einen Endgegner besiegen, obwohl Mo jahrelange Shooter-Erfahrung besitzt? Und was hat ein Wasserschwein mit der Glücksspielindustrie zu tun?&lt;/p&gt;&lt;p&gt;In Folge 35 beschäftigen sich Mo und Guru mit Evoplay, einem Anbieter, der klassische Glücksspielmechaniken mit Elementen aus Rollenspielen, Shootern und Arcade-Games kombiniert.&lt;/p&gt;&lt;p&gt;Wir beleuchten die Unternehmensgeschichte, Finanzen, Lizenzen, technische Entwicklung und internationale Zusammenarbeit. Außerdem sprechen wir über Dungeon: Immortal Evil, Star Guardians, Uncrossable Rush und die Greatest-Catch-Reihe.&lt;/p&gt;&lt;p&gt;Besonders kritisch betrachten wir Player Space und die Frage, wie sich langfristige Fortschrittssysteme auf die Wahrnehmung von Glücksspiel auswirken können.&lt;/p&gt;&lt;p&gt;Was ist tatsächliche Kontrolle? Was ist lediglich das Gefühl von Kontrolle? Und weshalb bedeutet ein Treffer noch lange keinen Gewinn?&lt;/p&gt;&lt;p&gt;👕 Entdeckt außerdem unsere SLOT-CAST-T-Shirts in der Classic und Signature Edition.&lt;/p&gt;&lt;p&gt;🌐 &lt;a href=&quot;https://derslotcast.com&quot;&gt;https://derslotcast.com&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Zwei Generationen. Zwei Perspektiven. Ein gemeinsamer Podcast.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;🔞 Unser Podcast dient der Unterhaltung, Information und kritischen Aufklärung. Glücksspiel kann abhängig machen.&lt;/p&gt;&lt;p&gt;Informationen und Hilfe unter check-dein-spiel.de.&lt;/p&gt;",
+      "pubDate": "2027-01-01T23:15:00.000Z",
+      "url": "https://anchor.fm/s/11248c624/podcast/play/132802827/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F441296680-44100-2-a1167364d01d58.mp3",
+      "duration": "01:47:48",
+      "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45917265/45917265-1778146070627-1f954a1c25b86.jpg",
+      "season": "1",
+      "explicit": false
+    },
     {
       "guid": "85e01fff-5e56-4678-8da4-e61875202eb6",
       "episodeNum": "34",
